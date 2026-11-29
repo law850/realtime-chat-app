@@ -58,7 +58,7 @@ realtime-chat/
     │   └── main.jsx
     ├── package.json
     └── vite.config.js
-🚀 Local Development Setup
+##**🚀 Local Development Setup**
 Prerequisites
 Python 3.10+
 
@@ -66,7 +66,7 @@ Node.js 18+
 
 Redis (optional, but recommended for local WebSockets)
 
-1. Backend Setup (Django)
+##**1. Backend Setup (Django)**
 Open a terminal and run the following commands:
 
 bash
@@ -74,12 +74,12 @@ bash
 git clone https://github.com/law85/realtime-chat-app.git
 cd realtime-chat-app
 
-# Create and activate virtual environment
+## Create and activate virtual environment
 python -m venv venv
 venv\Scripts\activate   # Windows
 # source venv/bin/activate  # Mac/Linux
 
-# Install dependencies
+## **Install dependencies**
 pip install -r requirements.txt
 
 # Run migrations
@@ -94,17 +94,17 @@ The backend will run on http://127.0.0.1:8000
 Open a new terminal window and run:
 
 bash
-# Navigate to the frontend folder
+## Navigate to the frontend folder
 cd frontend
 
-# Install dependencies
+## Install dependencies
 npm install
 
-# Start the development server
+## Start the development server
 npm run dev
 The frontend will run on http://localhost:5173
 
-🌍 Deployment Guide
+## **🌍 Deployment Guide**
 Backend (Render)
 Create a Web Service on Render.
 
@@ -114,7 +114,7 @@ Set the Build Command to: ./build.sh
 
 Set the Start Command to: daphne -b 0.0.0.0 -p $PORT chatcore.asgi:application
 
-Add the following Environment Variables:
+** Add the following Environment Variables:**
 
 Key	Value
 SECRET_KEY	Your Django Secret Key
@@ -131,12 +131,12 @@ Set Root Directory to frontend.
 
 Update your App.jsx API URLs to point to your live Render backend (e.g., https://your-backend-url.onrender.com).
 
-Deploy!
+## Deploy!
 
 🤝 Contributing
 Contributions, issues, and feature requests are welcome! Feel free to check the issues page.
 
-📝 License
+## 📝 License
 This project is licensed under the MIT License.
 
 Built with ❤️ by Simiyu Lawrence
